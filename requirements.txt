@@ -1,0 +1,69 @@
+# ============================================================
+# RAG Application - Requirements
+# Models: OpenAI + Mistral | VectorDB: ChromaDB
+# ============================================================
+
+# ----------------------------
+# Core LLM Providers
+# ----------------------------
+openai                          # OpenAI GPT models (GPT-4o, GPT-4, etc.)
+mistralai                       # Mistral AI client (Mistral-7B, Mixtral, etc.)
+
+# ----------------------------
+# LLM Orchestration / RAG Framework
+# ----------------------------
+langchain                       # Core LangChain framework
+langchain-openai                # LangChain OpenAI integration
+langchain-mistralai             # LangChain Mistral integration
+langchain-community             # Community integrations (loaders, tools, etc.)
+langchain-chroma                # LangChain ChromaDB integration
+langchain-text-splitters        # Text splitting utilities
+
+# ----------------------------
+# Vector Database
+# ----------------------------
+chromadb                        # ChromaDB vector store (local + persistent)
+
+# ----------------------------
+# Embeddings
+# ----------------------------
+sentence-transformers           # Local embedding models (HuggingFace)
+tiktoken                        # OpenAI tokenizer (used for token counting)
+
+# ----------------------------
+# Document Loaders & Parsing
+# ----------------------------
+pypdf                           # PDF loading and parsing
+python-docx                     # Word document (.docx) support
+beautifulsoup4                  # HTML/web page parsing
+lxml                            # XML/HTML parser (used by bs4)
+markdown                        # Markdown file support
+
+# ----------------------------
+# Data Handling & Utilities
+# ----------------------------
+numpy<2                         # Pinned below v2 to avoid torch/numba ABI conflicts
+pandas                          # Data manipulation
+pydantic                        # Data validation and settings management
+python-dotenv                   # Load environment variables from .env file
+tenacity                        # Retry logic for API calls
+tqdm                            # Progress bars
+
+# ----------------------------
+# API / Backend (Optional)
+# ----------------------------
+fastapi                         # REST API framework
+uvicorn                         # ASGI server for FastAPI
+httpx                           # Async HTTP client
+
+# ----------------------------
+# Evaluation & Observability
+# ----------------------------
+ragas                           # RAG evaluation framework
+langsmith                       # LangChain tracing & observability
+
+# ----------------------------
+# Jupyter / Development
+# ----------------------------
+ipykernel                       # Jupyter kernel support
+notebook                        # Jupyter Notebook
